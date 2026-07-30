@@ -1,0 +1,1 @@
+Add your product images into the images folder and edit index.html.
