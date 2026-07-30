@@ -1,1 +1,4 @@
-Add your product images into the images folder and edit index.html.
+DAVASAS Website Template
+
+Replace the sample content with your products and images.
+Upload these files to your GitHub repository root.

@@ -1,7 +1,6 @@
-body{font-family:Arial,sans-serif;margin:0;background:#faf7f5}
-header{background:#6d1736;color:#fff;padding:20px;text-align:center}
-.hero{padding:60px;text-align:center}
-.btn{display:inline-block;background:#6d1736;color:#fff;padding:12px 18px;text-decoration:none;border-radius:6px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:20px}
-.card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
-footer{background:#222;color:#fff;padding:20px;text-align:center}
+body{margin:0;font-family:Arial;background:#f5f2ef}
+header{background:#6b1434;color:#fff;text-align:center;padding:30px}
+.hero{text-align:center;padding:60px}
+.btn{display:inline-block;background:#6b1434;color:#fff;padding:12px 20px;text-decoration:none;border-radius:6px}
+.card{margin:20px;background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+footer{background:#222;color:#fff;text-align:center;padding:25px;margin-top:30px}
